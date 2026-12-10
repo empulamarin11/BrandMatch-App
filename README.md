@@ -38,7 +38,7 @@ Ing. Diego Noguera
 
 **INTEGRANTES:**
 
-\- Amaguaña Kevin @Kevin13201j (kjamaguana@uce.edu.ec)<br>
+\- Amaguaña Kevin @Kevin13201j (kjamaguana@uce.edu.ec)<br> 
 \- Guaicha Jordan @Jordan-114 (jsguaicha@uce.edu.ec)<br>
 \- Marcalla Jefferson @Jeff97ares (jlmcarlla@uce.edu.ec)<br>
 \- Pilatuña Dayana @dapilatuna (dapilatuna@uce.edu.ec)<br>
