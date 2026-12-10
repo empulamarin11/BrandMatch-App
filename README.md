@@ -42,7 +42,7 @@ Ing. Diego Noguera
 \- Guaicha Jordan @Jordan-114 (jsguaicha@uce.edu.ec)<br>
 \- Marcalla Jefferson @Jeff97ares (jlmcarlla@uce.edu.ec)<br>
 \- Pilatuña Dayana @dapilatuna (dapilatuna@uce.edu.ec)<br>
-\- Pulamarín Erick @mpulamarin11 (empulamarinp@uce.edu.ec)
+\- Pulamarín Erick @empulamarin11 (empulamarinp@uce.edu.ec)
 
 <br>
 
